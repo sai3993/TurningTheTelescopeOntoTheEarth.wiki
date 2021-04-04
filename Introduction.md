@@ -1,0 +1,57 @@
+Welcome to the TurningTheTelescopeOntoTheEarth wiki!
+
+# What is Icetower
+Icetowers are invented by Dr.Sonam Wangchuk, inorder to address the water scarcity problem in Ladakh(Cold desert)
+in the spring season(April to May) when there is not enough water to irrigate agricultural fields.
+During winter nights, the water streams that have active flow even in winter season(Dec-March),
+are channeled to a downstream location and allowed to be sprayed vertically upward into the open sky and fall back on to the 
+skeleton of seabuck thorn branches.
+Due to subzero temperatures and increased surface area of micron sized droplets, the droplets start to freeze as they deposit
+on the branches. This structure gives a conical frozen ice structure that grows in size as more and more water is sprayed.
+In the daytime, due to the low surface area and lesser sunlit area, the conical structure sustains very less loss of water 
+in the form of melt, compared to flat surface of frozen ice of same volume.
+![Icestupa](http://icestupa.org/files/2015-03/img_4576.jpg)
+![Icestupa for irrigating plants](http://icestupa.org/files/2015-03/1426868109_plantation.jpg)
+
+# Climate
+The climate in Ladakh is Cold desert type(BWk as per Köppen climate classification) , usually feature hot (or warm in a few instances), 
+dry summers, though summers are not typically as hot as hot desert climates. Unlike hot desert climates, cold desert climates 
+tend to feature cold, dry winters. Unlike hot desert climates, cold desert climates tend to feature cold, dry winters. Snow tends to be rare in regions with this climate.
+![Cold Desert_World](https://en.wikipedia.org/wiki/Desert_climate#/media/File:Koppen-Geiger_Map_BWk_present.svg)
+
+# Source of water
+The major sources of water in the valleys of Ladakh are glacier melt and spring water, which get channelized into the streams or nallas, 
+which later join the Indus River.
+
+# Methodology to find the location for icestupas/icetowers
+Currently a manual field survey is done after getting a preliminary information from google earth 3D visualization.
+## Factors for suitability
+The water stream should have flowspeed more than 1 feet/sec in winter months. 
+
+The distance between the water stream inlet and the icetower outlet should be less than 500m.
+
+The head between the inlet and outlet must be more than 100m.
+
+The slope is optimal for the icetower structure to stand vertically and maintain the near regular conical shape
+
+# Challenges
+1. There are risk of water in the pipeline getting frozen when the flow speed is less.
+Inorder to reduce the freezing of water flow inside the pipe, the pipeline is placed at about 4 feet below 
+the soil, below the frost line of soil, where the temperature is above zero even in the night time.
+![Water freezing inside the pipeline](http://icestupa.org/files/2015-02/the_happiness_was_shortlived_next_day_the_whole_pipeline_froze_and_got_blocked_to_the_rescue_came_all_the_students_from_secmol_campus_and_took_out_the_pipes_to_heat_in_the_sun.jpg)
+
+2.  Finding a consistent stream/nalla with consistent water flow in winter nights.
+
+3. The icetower should be located between an elevation of 3000 to 4500m AMSL.
+
+# Turning to the Geospatial Solution to ease the challenges
+## Limitations of Google Earth
+Google earth can provide information about the head between two points only on manual query but cannot
+provide set of all locations that have i) required head difference, ii) slope range, iii) elevation range and
+iv) pipeline length 
+## QGIS python based solution with geospatial inputs such as Elevation model and Land-use&Land-cover
+
+
+
+
+
