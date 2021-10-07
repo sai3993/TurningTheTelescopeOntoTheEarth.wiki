@@ -60,8 +60,6 @@ The limitations of Google Earth are overcome by using customized python program 
 Till now objective (i) has been achieved i.e., Automation for providing suitable inlet and outlet locations for icetower construction
 
 
-[GIS map for providing suitable locations](<iframe style="border: none;" height="400" width="600" src="https://bhuvan-suvidha1.nrsc.gov.in/maps/2256/embed"></iframe>)
-
 
 
 
