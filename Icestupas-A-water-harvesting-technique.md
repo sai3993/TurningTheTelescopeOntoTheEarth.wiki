@@ -42,7 +42,7 @@ the soil, below the frost line of soil, where the temperature is above zero even
 
 2.  Finding a consistent stream/nalla with consistent water flow in winter nights.
 
-3. The icetower should be located between an elevation of 3000 to 4500m AMSL.
+3. The icetower should be located between an elevation of 3000 to 4500m AMSL. Desirable to be nearer to human settlements. 
 
 # Turning to the Geospatial Solution to ease the challenges
 ## Limitations of Google Earth
@@ -54,8 +54,13 @@ Aim of the project is to create a QGIS python based solution to create a tool wi
 i) Provide suitable inlet and outlet locations for icetower construction,
 ii) Identify temperature suitable region which is suitable for icetower to sustain throughout the winter.
 iii) Estimate the volume potential of each solution icetower site.
-This enables identification of locations that can be benefitted by icetower construction, taking into accounta large geographic area.
+This enables identification of locations that can be benefitted by icetower construction, taking into account a larger geographic area.
 The limitations of Google Earth are overcome by using customized python program and geospatial inputs.
+
+Till now objective (i) has been achieved i.e., Automation for providing suitable inlet and outlet locations for icetower construction
+
+
+
 
 
 
