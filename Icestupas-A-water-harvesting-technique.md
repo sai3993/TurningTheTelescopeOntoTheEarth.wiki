@@ -1,8 +1,8 @@
 Welcome to the TurningTheTelescopeOntoTheEarth wiki!
 
 # What is Icetower
-Icetowers are invented by Dr.Sonam Wangchuk, inorder to address the water scarcity problem in Ladakh(Cold desert)
-in the spring season(April to May) when there is not enough water to irrigate agricultural fields.
+Icetowers are invented by as an alternative method to conserve water for utilization for productive activities namely agriculture, in the spring season(April to May) when there is not enough water to irrigate agricultural fields.. Designed by Dr.Sonam Wangchuk, inorder to address the water scarcity problem in Ladakh(Cold desert). This technique is modified version of artificial glaciers by Chewang Norphel, the "Iceman of Ladakh".
+
 During winter nights, the water streams that have active flow even in winter season(Dec-March),
 are channeled to a downstream location and allowed to be sprayed vertically upward into the open sky and fall back on to the 
 skeleton of seabuck thorn branches.
