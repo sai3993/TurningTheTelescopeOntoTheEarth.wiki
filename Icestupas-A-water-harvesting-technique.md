@@ -62,11 +62,9 @@ The limitations of Google Earth are overcome by using customized python program 
 Till now objective (i) has been achieved i.e., Automation for providing suitable inlet and outlet locations for icetower construction
 
 Site visit photos
-[1.Icetower at Phuktsey](https://drive.google.com/file/d/1vMLWs7JZSMwSX69aOSuHKBy4_O6Gc3Ol/view?usp=sharing)
-[2.Stream which is feeding Phuktsey Icetower](https://drive.google.com/file/d/1YBLe2hGP3SJAQdOnjHs1smF8n7bHD3L0/view?usp=sharing)
-![3.Small waterpool at the inlet or head location of icetower](https://github.com/sai3993/TurningTheTelescopeOntoTheEarth/blob/main/photo1_fdc_TriBhuvan_FdcBhuvanTGW_LinearPlantation_Line_cf5d0af3a08b907_8_6_2_19_10_2019.jpg)
-[4. SECMOL team_and_myself](https://github.com/sai3993/TurningTheTelescopeOntoTheEarth/blob/main/SECMOL_team_and_me.PNG)
-![SECMOL team](https://github.com/sai3993/TurningTheTelescopeOntoTheEarth/blob/main/SECMOL_team_and_me.PNG)
+![1.Icetower at Phuktsey](https://github.com/sai3993/TurningTheTelescopeOntoTheEarth/blob/main/DSC04670.JPG)
+![2.Small waterpool at the inlet or head location of icetower](https://github.com/sai3993/TurningTheTelescopeOntoTheEarth/blob/main/photo1_fdc_TriBhuvan_FdcBhuvanTGW_LinearPlantation_Line_cf5d0af3a08b907_8_6_2_19_10_2019.jpg)
+![3. SECMOL team_and_myself](https://github.com/sai3993/TurningTheTelescopeOntoTheEarth/blob/main/SECMOL_team_and_me.PNG)
 
 
 
