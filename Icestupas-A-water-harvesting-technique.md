@@ -64,7 +64,7 @@ Till now objective (i) has been achieved i.e., Automation for providing suitable
 GIS tool for optimal icetower location in Phuktsey
 ![GIS tool for optimal icetower location in Phuktsey](https://github.com/sai3993/TurningTheTelescopeOntoTheEarth/blob/main/Shara_optimalicestupas_overview.JPG)
 
-#Site visit photos
+## Site visit photos
 1.Icetower at Phuktsey
 ![1.Icetower at Phuktsey](https://github.com/sai3993/TurningTheTelescopeOntoTheEarth/blob/main/DSC04670.JPG)
 
