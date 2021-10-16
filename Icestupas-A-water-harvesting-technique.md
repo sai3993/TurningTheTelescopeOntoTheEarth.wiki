@@ -65,6 +65,7 @@ Site visit photos
 [1.Icetower at Phuktsey](https://drive.google.com/file/d/1vMLWs7JZSMwSX69aOSuHKBy4_O6Gc3Ol/view?usp=sharing)
 [2.Stream which is feeding Phuktsey Icetower](https://drive.google.com/file/d/1YBLe2hGP3SJAQdOnjHs1smF8n7bHD3L0/view?usp=sharing)
 [3.Small waterpool at the inlet or head location of icetower](https://drive.google.com/file/d/13R76Od5DDWAyIjZq5erAemj_fidwfJ-3/view?usp=sharing)
+https://github.com/sai3993/TurningTheTelescopeOntoTheEarth/blob/main/SECMOL_team_and_me.PNG
 
 
 
