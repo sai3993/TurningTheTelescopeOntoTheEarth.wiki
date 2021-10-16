@@ -62,8 +62,10 @@ The limitations of Google Earth are overcome by using customized python program 
 Till now objective (i) has been achieved i.e., Automation for providing suitable inlet and outlet locations for icetower construction
 
 Output of GIS tool 
+
 1.for optimal icetower location in Phuktsey
 ![GIS tool for optimal icetower location in Phuktsey](https://github.com/sai3993/TurningTheTelescopeOntoTheEarth/blob/main/Shara_optimalicestupas_overview.JPG)
+
 2. for optimal icetower location in Phey
 ![GIS tool for optimal icetower location in Phey](https://github.com/sai3993/TurningTheTelescopeOntoTheEarth/blob/main/Phyang_optimalicestupas_overview.JPG)
 
