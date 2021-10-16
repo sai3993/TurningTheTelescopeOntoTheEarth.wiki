@@ -60,7 +60,8 @@ The limitations of Google Earth are overcome by using customized python program 
 Till now objective (i) has been achieved i.e., Automation for providing suitable inlet and outlet locations for icetower construction
 
 Site visit photos
-![Icetower_Phuktsey](https://drive.google.com/file/d/1vMLWs7JZSMwSX69aOSuHKBy4_O6Gc3Ol/view?usp=sharing)
+[Icetower at Phuktsey](https://drive.google.com/file/d/1vMLWs7JZSMwSX69aOSuHKBy4_O6Gc3Ol/view?usp=sharing)
+[Stream which is feeding Phuktsey Icetower](https://drive.google.com/file/d/1YBLe2hGP3SJAQdOnjHs1smF8n7bHD3L0/view?usp=sharing)
 
 
 
