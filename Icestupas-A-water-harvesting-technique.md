@@ -72,10 +72,10 @@ Output of GIS tool
 ![GIS tool for optimal icetower location in Phey](https://github.com/sai3993/TurningTheTelescopeOntoTheEarth/blob/main/Phyang_optimalicestupas_overview.JPG)
 
 ## Site visit photos
-1.Icetower at Phuktsey
+1.Icetower at Phuktsey(Shara)
 ![1.Icetower at Phuktsey](https://github.com/sai3993/TurningTheTelescopeOntoTheEarth/blob/main/DSC04670.JPG)
 
-2.Small waterpool at the inlet or head location of icetower
+2.Small waterpool at the inlet or head location of icetower at Phuktsey(Shara)
 ![2.Small waterpool at the inlet or head location of icetower](https://github.com/sai3993/TurningTheTelescopeOntoTheEarth/blob/main/photo1_fdc_TriBhuvan_FdcBhuvanTGW_LinearPlantation_Line_cf5d0af3a08b907_8_6_2_19_10_2019.jpg)
 
 3. SECMOL team_and_myself(left)
