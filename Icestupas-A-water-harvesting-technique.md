@@ -20,7 +20,7 @@ The climate in Ladakh is Cold desert type(BWk as per Köppen climate classificat
 dry summers, though summers are not typically as hot as hot desert climates. Unlike hot desert climates, cold desert climates 
 tend to feature cold, dry winters. Unlike hot desert climates, cold desert climates tend to feature cold, dry winters. Snow tends to be rare in regions with this climate.
 
-![Cold Desert_World](https://en.wikipedia.org/wiki/Desert_climate#/media/File:Koppen-Geiger_Map_BWk_present.svg)
+![Cold Desert Region on World Map](https://upload.wikimedia.org/wikipedia/commons/0/07/Koppen-Geiger_Map_BWk_present.svg))
 
 # Source of water
 The major sources of water in the valleys of Ladakh are glacier melt and spring water, which get channelized into the streams or nallas, 
