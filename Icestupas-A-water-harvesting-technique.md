@@ -12,6 +12,7 @@ In the daytime, due to the low surface area and lesser sunlit area, the conical 
 in the form of melt, compared to flat surface of frozen ice of same volume.
 ![Icestupa](http://icestupa.org/files/2015-03/img_4576.jpg)
 ![Icestupa for irrigating plants](http://icestupa.org/files/2015-03/1426868109_plantation.jpg)
+Ref: icestupa.org
 
 
 
@@ -42,7 +43,7 @@ The slope is optimal for the icetower structure to stand vertically and maintain
 Inorder to reduce the freezing of water flow inside the pipe, the pipeline is placed at about 4 feet below 
 the soil, below the frost line of soil, where the temperature is above zero even in the night time. Pipeline used has diameter of about 18cm
 ![Water freezing inside the pipeline](http://icestupa.org/files/2015-02/the_happiness_was_shortlived_next_day_the_whole_pipeline_froze_and_got_blocked_to_the_rescue_came_all_the_students_from_secmol_campus_and_took_out_the_pipes_to_heat_in_the_sun.jpg)
-
+Ref: icestupa.org
 2.  Finding a stream/nalla with consistent water flow in winter nights.
 
 3. The icetower should be located between an elevation of 3000 to 4500m AMSL. Desirable to be nearer to human settlements (human settlements in Ladakh are seen upto about 4000m AMSL with most population at around 3300m to 3500m AMSL). 
