@@ -1,0 +1,1 @@
+Water distribution is regulated by volunteers appointed by the village community through the existing network of kuhls and channels. 
