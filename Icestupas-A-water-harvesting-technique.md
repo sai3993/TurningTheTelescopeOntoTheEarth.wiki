@@ -27,6 +27,7 @@ which later join the Indus River.
 
 # Methodology to find the location for icestupas/icetowers
 Currently a manual field survey is done after getting a preliminary information from google earth 3D visualization.
+
 ## Factors for suitability (based on interaction with SECMOL team) 
 The water stream should have flowspeed more than 1 feet/sec in winter months.
 
@@ -39,12 +40,12 @@ The slope is optimal for the icetower structure to stand vertically and maintain
 # Challenges
 1. There are risk of water in the pipeline getting frozen when the flow speed is less.
 Inorder to reduce the freezing of water flow inside the pipe, the pipeline is placed at about 4 feet below 
-the soil, below the frost line of soil, where the temperature is above zero even in the night time.
+the soil, below the frost line of soil, where the temperature is above zero even in the night time. Pipeline used has diameter of about 18cm
 ![Water freezing inside the pipeline](http://icestupa.org/files/2015-02/the_happiness_was_shortlived_next_day_the_whole_pipeline_froze_and_got_blocked_to_the_rescue_came_all_the_students_from_secmol_campus_and_took_out_the_pipes_to_heat_in_the_sun.jpg)
 
-2.  Finding a consistent stream/nalla with consistent water flow in winter nights.
+2.  Finding a stream/nalla with consistent water flow in winter nights.
 
-3. The icetower should be located between an elevation of 3000 to 4500m AMSL. Desirable to be nearer to human settlements. 
+3. The icetower should be located between an elevation of 3000 to 4500m AMSL. Desirable to be nearer to human settlements (human settlements in Ladakh are seen upto about 4000m AMSL with most population at around 3300m to 3500m AMSL). 
 
 # Turning to the Geospatial Solution to ease the challenges
 ## Limitations of Google Earth
@@ -55,7 +56,7 @@ iv) pipeline length
 Aim of the project is to create a QGIS python based solution to create a tool with following benefits:
 i) Provide suitable inlet and outlet locations for icetower construction,
 ii) Identify temperature suitable region which is suitable for icetower to sustain throughout the winter.
-iii) Estimate the volume potential of each solution icetower site.
+iii) Estimate the volume potential of each suitable icetower site, based on inlet-outlet head, air temperature and solar radiation conditions.
 This enables identification of locations that can be benefitted by icetower construction, taking into account a larger geographic area.
 The limitations of Google Earth are overcome by using customized python program and geospatial inputs.
 
@@ -76,7 +77,7 @@ Output of GIS tool
 2.Small waterpool at the inlet or head location of icetower
 ![2.Small waterpool at the inlet or head location of icetower](https://github.com/sai3993/TurningTheTelescopeOntoTheEarth/blob/main/photo1_fdc_TriBhuvan_FdcBhuvanTGW_LinearPlantation_Line_cf5d0af3a08b907_8_6_2_19_10_2019.jpg)
 
-3. SECMOL team_and_myself
+3. SECMOL team_and_myself(left)
 ![3. SECMOL team_and_myself](https://github.com/sai3993/TurningTheTelescopeOntoTheEarth/blob/main/SECMOL_team_and_me.PNG)
 
 
