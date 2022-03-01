@@ -28,7 +28,7 @@ which later join the Indus River.
 # Methodology to find the location for icestupas/icetowers
 Currently a manual field survey is done after getting a preliminary information from google earth 3D visualization.
 ## Factors for suitability
-The water stream should have flowspeed more than 1 feet/sec in winter months. 
+The water stream should have flowspeed more than 1 feet/sec in winter months.(Source: based on interaction with SECMOL team) 
 
 The distance between the water stream inlet and the icetower outlet should be less than 500m.
 
