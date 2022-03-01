@@ -46,7 +46,7 @@ the soil, below the frost line of soil, where the temperature is above zero even
 Ref: icestupa.org
 2.  Finding a stream/nalla with consistent water flow in winter nights.
 
-3. The icetower should be located between an elevation of 3000 to 4500m AMSL. Desirable to be nearer to human settlements (human settlements in Ladakh are seen upto about 4000m AMSL with most population at around 3300m to 3500m AMSL). 
+3. The icetower should be located between an elevation of 3000 to 4500m AMSL. Desirable to be nearer to human settlements (human settlements in Ladakh are seen upto about 4000m AMSL with most population at around 3300m to 3500m AMSL). And freezing is efficient at higher elevations due to temperature lapse rate relationship with elevation.
 
 # Turning to the Geospatial Solution to ease the challenges
 ## Limitations of Google Earth
