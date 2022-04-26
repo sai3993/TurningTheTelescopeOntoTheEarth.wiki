@@ -23,3 +23,6 @@ http://www.rainwaterharvesting.org/Rural/tranhimreg_tradi.htm?msclkid=bfa28503c5
 
 
 # Artificial Ice Reservoirs
+
+#Planting treess and Shrubs:
+https://www.ijcmas.com/6-3-2017/Phuntsog%20Tundup,%20et%20al.pdf?msclkid=bfa3c04ec57a11eca5d6bd678a9f5df6
